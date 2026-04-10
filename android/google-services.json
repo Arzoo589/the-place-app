@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "734907318045",
+    "project_id": "the-place-5a2f0",
+    "storage_bucket": "the-place-5a2f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734907318045:android:e6ed44e7e7ede9ca406bf4",
+        "android_client_info": {
+          "package_name": "com.example.the_place_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-h_9KirxyECfRODXYIH1pLh8xef6YXDA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
